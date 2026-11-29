@@ -22,7 +22,7 @@
 
 ### PROGRAMMING
 
-<img src="https://skillicons.dev/icons?i=cpp,python,js,html,css" />
+<img src="https://skillicons.dev/icons?i=cpp,c,python,js,html,css" />
 
 ### SOFTWARE
 

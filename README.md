@@ -27,8 +27,6 @@
 ### SOFTWARE
 
 <img src="https://skillicons.dev/icons?i=react,tailwind,nodejs,mysql,supabase,arduino,git,github,vscode" />
-<br>
-<img src="https://img.shields.io/badge/Fusion_360-FF6B00?style=for-the-badge&logo=autodesk&logoColor=white" />
 
 
 </div>

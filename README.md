@@ -108,7 +108,7 @@ Small experiments, unfinished prototypes, ideas, and engineering explorations.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=qiuFrrl&show_icons=true&v=3&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&rank_icon=github" width="49%" />
+<img src="https://github-readme-stats.vercel.app/api?username=qiuFrrl&show_icons=true&v=4&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&rank_icon=github" width="49%" />
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=qiuFrrl&layout=compact&v=3&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" width="41%" />
 

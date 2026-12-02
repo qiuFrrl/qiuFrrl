@@ -16,7 +16,7 @@
 
 ---
 
-## `01 // TECH.STACK`
+## `01 // TECH`
 
 <div align="center">
 
@@ -33,7 +33,7 @@
 
 ---
 
-## `02 // PROJECT.DATABASE`
+## `02 // PROJECT`
 
 <table>
 <tr>

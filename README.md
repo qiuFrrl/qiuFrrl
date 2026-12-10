@@ -16,7 +16,7 @@
 
 ---
 
-## `01 // TECH`
+## `01 TECH`
 
 <div align="center">
 
@@ -33,7 +33,7 @@
 
 ---
 
-## `02 // PROJECT`
+## `02 PROJECT`
 
 <table>
 <tr>
@@ -85,7 +85,7 @@ Small experiments, unfinished prototypes, ideas, and engineering explorations.
 
 ---
 
-## `03 // CURRENT.LEARNING`
+## `03 CURRENT LEARNING`
 
 ```text
 [01]  Intelligent Robotics
@@ -104,7 +104,7 @@ Small experiments, unfinished prototypes, ideas, and engineering explorations.
 > *"Every project here is a subsystem. The long-term plan is to wire them into a single system that can sense, decide, and move."*
 ---
 
-## `04 // GITHUB.ACTIVITY`
+## `04 GITHUB ACTIVITY`
 
 <div align="center">
 

@@ -49,7 +49,7 @@ A custom-built drone exploring gesture-based control, embedded flight systems, a
 </td>
 <td width="50%">
 
-### Quadpod
+### Quadruped  (COMING SOON)
 **Mini Quadruped Robot**
 
 A compact quadruped robot with web-based manual control and autonomous exploration concepts.

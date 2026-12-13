@@ -28,6 +28,7 @@
 
 <img src="https://skillicons.dev/icons?i=react,tailwind,nodejs,mysql,supabase,arduino,git,github,vscode" />
 <img src="https://cdn.simpleicons.org/platformio/F5822A" width="40" alt="PlatformIO">
+<img src="https://cdn.simpleicons.org/espressif/E7352C" width="40" alt="ESP32">
 
 
 </div>

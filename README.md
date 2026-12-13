@@ -27,6 +27,7 @@
 ### SOFTWARE
 
 <img src="https://skillicons.dev/icons?i=react,tailwind,nodejs,mysql,supabase,arduino,git,github,vscode" />
+<img src="https://cdn.simpleicons.org/platformio/F5822A" width="40" alt="PlatformIO">
 
 
 </div>
